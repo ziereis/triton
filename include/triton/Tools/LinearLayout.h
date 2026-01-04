@@ -97,11 +97,11 @@ namespace mlir::triton {
 //
 //  2. "Apply" an LL, i.e. use it to map an input index to an output index.
 //     A function for this that uses LLVM-dialect MLIR as its input and output
-//     lives in TritonGPUToLLVM.h.
+//     lives in Conversion/TritonGPUToLLVM/Utility.h.
 //
 //  3. Convert an existing Triton layout (e.g. BlockedLayoutAttr) to an LL.
-//     These functions live in TritonGPU/LinearLayoutConversions.h.  During
-//     TTGIR -> LLVM codegen, we convert Triton layouts to linear layouts and
+//     These functions live in Dialect/TritonGPU/IR/LinearLayoutConversions.h.
+//     During TTGIR -> LLVM codegen, we convert Triton layouts to linear layouts and
 //     then apply them.  In the future, we intend to remove the Triton layouts
 //     entirely.
 //
